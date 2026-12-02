@@ -1,0 +1,13 @@
+id,name,parent_id/id,function,phone,email
+parguela_k001,Lucía Pereira Lago,parguela_c001,Responsable de compras,986 555 211,lucia@atlantico.example
+parguela_k002,Brais Otero Sanmartín,parguela_c001,Administración,986 555 212,brais@atlantico.example
+parguela_k003,Antonio Lagoa Rial,parguela_c002,Gerente,986 555 213,antonio@lagoa.example
+parguela_k004,Uxía Fernández Costas,parguela_c003,Directora,986 555 214,direccion@academiacastelao.example
+parguela_k005,Martín Rey Iglesias,parguela_c003,Coordinador TIC,986 555 215,tic@academiacastelao.example
+parguela_k006,Carmen Souto Vidal,parguela_c004,Gerente,981 555 216,carmen@miramar.example
+parguela_k007,João Ferreira Santos,parguela_c006,Director de compras,+351 258 555 217,joao@minho.example
+parguela_k008,Noa Barreiro Lois,parguela_c007,Directora,986 555 218,noa@hotelria.example
+parguela_k009,Xoán Abal Prieto,parguela_c008,Técnico de informática,986 555 219,xabal@moana.example
+parguela_k010,Sergio Docampo Mariño,parguela_p001,Comercial,981 555 311,sdocampo@infodist.example
+parguela_k011,Iria Vázquez Pena,parguela_p002,Gestión de licencias,986 555 312,iria@licatlantico.example
+parguela_k012,Pablo Nieto Garrido,parguela_p003,Atención a empresas,986 555 313,pnieto@televigo.example

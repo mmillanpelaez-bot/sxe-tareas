@@ -1,0 +1,7 @@
+id,name,property_account_income_categ_id,property_account_expense_categ_id
+parguela_cat_hardware,Hardware,700000,600000
+parguela_cat_perifericos,Periféricos,700000,600000
+parguela_cat_redes,Redes,700000,600000
+parguela_cat_software,Software,700000,600000
+parguela_cat_servicios,Servicios,705000,600000
+parguela_cat_formacion,Formación,700000,600000

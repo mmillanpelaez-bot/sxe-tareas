@@ -1,0 +1,14 @@
+id,name
+parguela_tag_cliente,Cliente
+parguela_tag_mayorista,Mayorista
+parguela_tag_educacion,Educación
+parguela_tag_minorista,Minorista
+parguela_tag_intracomunitario,Intracomunitario
+parguela_tag_vip,VIP
+parguela_tag_admin_publica,Administración pública
+parguela_tag_proveedor,Proveedor
+parguela_tag_hardware,Hardware
+parguela_tag_software,Software
+parguela_tag_servicios,Servicios
+parguela_tag_servicios_prof,Servicios profesionales
+parguela_tag_alquiler,Alquiler

@@ -1,0 +1,14 @@
+id,name,is_company,vat,street,zip,city,state_id,country_id,phone,email,website,category_id,comment
+parguela_c001,Distribuciones Atlántico S.L.,True,ESB36218774,Rúa do Príncipe 10,36202,Vigo,Pontevedra,España,986 555 201,admin@atlantico.example,https://atlantico.example,"Cliente,Mayorista",
+parguela_c002,Talleres Lagoa S.L.,True,ESB36334100,Avda. de Madrid 112,36214,Vigo,Pontevedra,España,986555202,compras@lagoa.example,,Cliente,
+parguela_c003,Academia Castelao S.Coop.,True,ESF36407658,"Rúa Urzaiz 54, 2°",36201,Vigo,Pontevedra,España,+34 986 555 203,secretaria@academiacastelao.example,https://academiacastelao.example,"Cliente,Educación",Cooperativa
+parguela_c004,Clínica Dental Miramar S.L.,True,ESB15288434,Rúa Real 21,15003,A Coruña,La Coruña,España,981 555 204,recepcion@miramar.example,,Cliente,
+parguela_c005,Ferretería O Castro,False,ES35123456H,Rúa Torrecedeira 8,36208,Vigo,Pontevedra,España,986 555 205,ocastro@correo.example,,"Cliente,Minorista",Autónomo (persona física). Comercio minorista: recargo de equivalencia
+parguela_c006,Tecnologias do Minho Lda.,True,PT512345678,Rua de São Bento 77,4900-321,Viana do Castelo,,Portugal,+351 258 555 206,geral@minho.example,https://minho.example,"Cliente,Intracomunitario",Cliente de la UE: operación intracomunitaria
+parguela_c007,Hotel Ría de Arousa S.A.,True,ESA36512986,Avda. da Mariña 3,36600,Vilagarcía de Arousa,Pontevedra,España,986 555 207,direccion@hotelria.example,https://hotelria.example,"Cliente,VIP",
+parguela_c008,Concello de Moaña,True,ESP3602900G,Praza do Concello 1,36950,Moaña,Pontevedra,España,986 555 208,informatica@moana.example,https://moana.example,"Cliente,Administración pública",Administración pública
+parguela_p001,Infodistribución Galicia S.A.,True,ESA15612047,"Polígono do Tambre, Vía Pasteur 12",15890,Santiago de Compostela,La Coruña,España,981 555 301,pedidos@infodist.example,https://infodist.example,"Proveedor,Hardware",
+parguela_p002,Licencias Atlántico S.L.,True,ESB36720191,"Rúa Colón 26, 4°",36201,Vigo,Pontevedra,España,986 555 302,ventas@licatlantico.example,,"Proveedor,Software",
+parguela_p003,Telecomunicaciones Vigo S.L.,True,ESB36803450,Rúa Gran Vía 150,36211,Vigo,Pontevedra,España,986 555 303,empresas@televigo.example,,"Proveedor,Servicios",
+parguela_p004,Marta Gómez Fernández,False,ES36987654C,"Rúa Policarpo Sanz 15, 3°",36202,Vigo,Pontevedra,España,986 555 304,marta@gomezasesoria.example,,"Proveedor,Servicios profesionales",Gestora (profesional autónoma): sus facturas llevan retención de IRPF del 15%
+parguela_p005,Inmobiliaria Bouzas S.L.,True,ESB36911220,Avda. de Beiramar 60,36208,Vigo,Pontevedra,España,986 555 305,alquileres@bouzas.example,,"Proveedor,Alquiler",Alquiler del local: retención de IRPF del 19%
