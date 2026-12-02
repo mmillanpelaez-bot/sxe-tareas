@@ -54,7 +54,7 @@ sxe-tarea-11/
 
 ---
 
-## 1. Ejercicio 1. Dependencias
+## 1. Dependencias
 
 Tras activar el **modo desarrollador** en la base de datos `real`, se consultó la ficha técnica del módulo **Facturación (`account`)** antes y después de su instalación, filtrando por módulos _Instalados_ sin restricción de aplicaciones.
 
@@ -80,7 +80,7 @@ _(Nota: Posteriormente se instalaron exclusivamente las aplicaciones necesarias 
 
 ---
 
-## 2. Ejercicio 2. Configuración
+## 2. Configuración
 
 ### Datos de la empresa
 
@@ -114,7 +114,7 @@ Con el modo desarrollador activo, se habilitó el permiso técnico **Mostrar car
 
 ---
 
-## 3. Ejercicio 3. Importación
+## 3. Importación
 
 Todos los ficheros preparados en formato CSV UTF-8 con sus correspondientes **ID externos** (`parguela_...`) se encuentran en `datos/importacion/`.
 
@@ -153,7 +153,7 @@ Para respetar las dependencias relacionales en Odoo (`res.partner` y `product.te
 
 ---
 
-## 4. Ejercicio 4. Numeración
+## 4. Numeración
 
 Para cumplir con el Reglamento de Facturación español (RD 1619/2012) y continuar la serie histórica de ParguelaPlus sin huecos:
 
@@ -165,7 +165,7 @@ Para cumplir con el Reglamento de Facturación español (RD 1619/2012) y continu
 
 ---
 
-## 5. Ejercicio 5. Facturas
+## 5. Facturas
 
 ### Copia de seguridad previa
 
@@ -199,7 +199,7 @@ Para cumplir con el Reglamento de Facturación español (RD 1619/2012) y continu
 
 ---
 
-## 6. Ejercicio 6. Exportación y verificación
+## 6. Exportación y verificación
 
 Se exportaron los datos desde las vistas de lista de Odoo en formato `.xlsx` (marcando la opción _Exportación compatible con la importación_ para incluir los ID externos) y se guardaron en `datos/exportacion/`.
 
@@ -221,7 +221,7 @@ Se exportaron los datos desde las vistas de lista de Odoo en formato `.xlsx` (ma
 
 ---
 
-## 7. Ejercicio 7. Módulo adicional
+## 7. Módulo adicional
 
 - **Módulo elegido:** **Proyectos (`project`)**.
 - **Justificación frente a las otras opciones:** ParguelaPlus S.L. se dedica a la consultoría informática, instalación de equipamiento y mantenimiento técnico para empresas, por lo que no realiza venta minorista en mostrador físico (donde encajaría _Punto de venta_) y tiene una plantilla reducida centrada en servicios técnicos por cliente. El módulo **Proyectos** (100% funcional en Odoo Community) permite organizar los contratos de soporte técnico en tableros Kanban y vincular directamente cada proyecto y tarea con la ficha de clientes ya importada (`res.partner`).
