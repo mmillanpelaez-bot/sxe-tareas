@@ -30,9 +30,12 @@ sxe-tarea-11/
 │   ├── 09-producto-ed001-impuestos.png
 │   ├── 10-producto-ed001-proveedor.png
 │   ├── 11-lista-facturas-emitidas.png
-│   ├── 12-lista-facturas-recibidas.png
-│   ├── 13-factura-proveedor-irpf.png
-│   └── 14-modulo-proyectos.png
+│   ├── 12-factura-recargo-equivalencia.png
+│   ├── 13-factura-intracomunitaria.png
+│   ├── 14-factura-pdf.png
+│   ├── 15-lista-facturas-recibidas.png
+│   ├── 16-factura-proveedor-irpf.png
+│   └── 17-modulo-proyectos.png
 └── datos/
     ├── importacion/
     │   ├── clientes.csv
@@ -95,13 +98,13 @@ En _Ajustes → Usuarios y compañías → Compañías_, se configuró la ficha 
 
 En _Facturación → Configuración → Ajustes_ se verificó la localización fiscal **España - PyMEs (2008)** y los impuestos predeterminados al **21% B** tanto en ventas como en compras sobre precios con impuestos no incluidos:
 
-![Ajustes de facturación e impuestos por defecto](capturas/03-ajustes-facturacion.png)
+![Ajustes de facturación y localización fiscal](capturas/03-ajustes-facturacion.png)
 
 ### Diario de banco
 
 En _Facturación → Configuración → Diarios_, se configuró el diario **Banco (`BNK1`)** con el IBAN corporativo **BBVA** (`ES43 2080 5000 6830 1234 5678`):
 
-![Configuración del diario de Banco](capturas/04-diario-banco.png)
+![Configuración del diario de banco con IBAN](capturas/04-diario-banco.png)
 
 ### Funciones contables completas
 
@@ -138,13 +141,13 @@ Para respetar las dependencias relacionales en Odoo (`res.partner` y `product.te
 
 ### Evidencias de la importación
 
-![Lista de contactos cargados](capturas/06-lista-contactos.png)
+![Lista de contactos importados](capturas/06-lista-contactos.png)
 
-![Lista de productos cargados](capturas/07-lista-productos.png)
+![Catálogo de productos importados](capturas/07-lista-productos.png)
 
-![Configuración de cuentas contables en categoría Hardware](capturas/08-categoria-hardware.png)
+![Categoría Hardware con cuentas contables](capturas/08-categoria-hardware.png)
 
-![Ficha de producto ED-001 con IVA superreducido 4%](capturas/09-producto-ed001-impuestos.png)
+![Producto ED-001 con IVA superreducido 4%](capturas/09-producto-ed001-impuestos.png)
 
 ![Proveedor habitual configurado en ED-001](capturas/10-producto-ed001-proveedor.png)
 
@@ -158,7 +161,7 @@ Para cumplir con el Reglamento de Facturación español (RD 1619/2012) y continu
 2. En el borrador de la primera factura de octubre, se introdujo manualmente el número **`F2026-0101`** antes de confirmarla.
 3. A partir de ese patrón, Odoo generó de forma automática y correlativa las facturas **`F2026-0102`**, **`F2026-0103`**, **`F2026-0104`**, **`F2026-0105`** y **`F2026-0106`**, dejando la secuencia lista para emitir la `F2026-0107`.
 
-![Lista de facturas emitidas con numeración correlativa F2026-0101 a F2026-0106](capturas/11-lista-facturas-emitidas.png)
+![Listado correlativo de facturas emitidas F2026-0101 a F2026-0106](capturas/11-lista-facturas-emitidas.png)
 
 ---
 
@@ -168,16 +171,31 @@ Para cumplir con el Reglamento de Facturación español (RD 1619/2012) y continu
 
 - **Duplicado de base de datos realizado:** `real_antes_facturas` (creado en `http://localhost:8069/web/database/manager` justo antes de confirmar `F2026-0101` para garantizar la reversibilidad en caso de error de secuencia).
 
-### Resumen de facturas introducidas
+### Facturas emitidas (`F2026-0101` a `F2026-0106`)
 
-- **Facturas emitidas (`F2026-0101` a `F2026-0106`):** Base imponible total de **`9.140,00 €`** y total con impuestos de **`10.507,25 €`**, incluyendo el recargo de equivalencia del 5,2% en _Ferretería O Castro_ (`F2026-0103`, `314,24 €`) y la exención intracomunitaria del 0% en _Tecnologias do Minho Lda._ (`F2026-0104`, `2.650,50 €`).
-- **Facturas recibidas (`FACTU/2026/10/0001` a `0005`):** Registradas con la referencia original de cada proveedor (`ID-77812`, `LA/2026/0458`, `TV-26-10-0093`, `MG-2026-041`, `AL-2026-10`), sumando una base imponible de **`8.542,00 €`** y un total a pagar de **`10.089,32 €`**.
+- **Base imponible acumulada:** `9.140,00 €` | **Total facturado:** `10.507,25 €`.
+- **Recargo de equivalencia (`F2026-0103` — Ferretería O Castro):** Aplicación automática del IVA 21% (`52,29 €`) más recargo de equivalencia del 5,2% (`12,95 €`) sobre base de `249,00 €`, totalizando **`314,24 €`**:
 
-![Lista de facturas de proveedor con referencias](capturas/12-lista-facturas-recibidas.png)
+![Factura emitida con recargo de equivalencia F2026-0103](capturas/12-factura-recargo-equivalencia.png)
 
-![Detalle de factura de proveedor con IVA 21% y retención IRPF 15%](capturas/13-factura-proveedor-irpf.png)
+- **Operación intracomunitaria (`F2026-0104` — Tecnologias do Minho Lda.):** Aplicación automática de exención `0% UE B` por entrega intracomunitaria a Portugal sobre base de `2.650,50 €` (con 5% de descuento en línea), totalizando **`2.650,50 €`**:
 
-_(Nota: Las evidencias individuales del PDF de factura emitida, factura con recargo de equivalencia y factura intracomunitaria se encuentran verificadas en los totales de la tabla `11-lista-facturas-emitidas.png`)._
+![Factura emitida intracomunitaria F2026-0104](capturas/13-factura-intracomunitaria.png)
+
+- **Documento impreso en PDF (`F2026-0101` — Distribuciones Atlántico S.L.):** Diseño corporativo configurado mostrando logotipo, NIF `ESB36102341`, dirección fiscal en Vigo y cuenta bancaria BBVA para el pago:
+
+![Factura emitida F2026-0101 en formato PDF](capturas/14-factura-pdf.png)
+
+### Facturas recibidas (`FACTU/2026/10/0001` a `0005`)
+
+- **Base imponible acumulada:** `8.542,00 €` | **Total a pagar:** `10.089,32 €`.
+- Se registraron las **5 facturas de proveedor** conservando en el campo _Referencia_ el número original de cada emisor (`ID-77812`, `LA/2026/0458`, `TV-26-10-0093`, `MG-2026-041` y `AL-2026-10`):
+
+![Listado de facturas de proveedor con referencias](capturas/15-lista-facturas-recibidas.png)
+
+- **Factura con retención de IRPF (`FACTU/2026/10/0004` — Marta Gómez Fernández):** Sobre una base imponible de `250,00 €` (`Ref. MG-2026-041`), se aplicó simultáneamente **IVA soportado al 21%** (`+52,50 €`) y **retención IRPF del 15%** (`-37,50 €`), resultando un total a pagar de **`265,00 €`**:
+
+![Detalle de factura de proveedor con IVA y retención IRPF](capturas/16-factura-proveedor-irpf.png)
 
 ---
 
@@ -212,7 +230,7 @@ Se exportaron los datos desde las vistas de lista de Odoo en formato `.xlsx` (ma
   2. `Actualización de licencias antivirus (8 equipos)` (_En curso_)
   3. `Revisión preventiva mensual - Octubre 2026` (_Hecho_)
 
-![Tablero Kanban del módulo Proyectos](capturas/14-modulo-proyectos.png)
+![Tablero Kanban del módulo Proyectos con tareas del Hotel Ría de Arousa](capturas/17-modulo-proyectos.png)
 
 ---
 
